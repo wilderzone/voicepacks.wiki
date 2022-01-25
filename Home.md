@@ -14,6 +14,7 @@ Dodge:
 Frogkabobs:
 * VGCY
 * VGRD
+* VFT
 
 Gred:
 * VGW
@@ -23,6 +24,19 @@ GreenEarth:
 * VGRW
 * VSDD
 * VCA
+
+Karu:
+* VGY
+* VBE
+* VGTB
+* VGTA
+
+Mikesters:
+* VFF
+* VCD
+
+Tony:
+* VGCS
 
 Quench:
 * VGRD
