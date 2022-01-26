@@ -28,11 +28,18 @@ GreenEarth:
 * VSDD
 * VCA
 
+IcedWinds:
+* VGN
+* VGO
+* VGQ
+
 Karu:
 * VGY
+* VGS
 * VBE
 * VGTB
 * VGTA
+* VGTW
 
 Mikesters:
 * VFF
