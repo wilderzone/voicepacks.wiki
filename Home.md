@@ -1,6 +1,9 @@
 Current community packs
 ===
 
+Card:
+* VAA
+
 Chicken:
 * VQG
 * VGTA
