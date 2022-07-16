@@ -19,6 +19,9 @@ Frogkabobs:
 * VGRD
 * VFT
 
+Gierling:
+* VGS
+
 Gred:
 * VGW
 
@@ -29,9 +32,13 @@ GreenEarth:
 * VCA
 
 IcedWinds:
+* VGW
 * VGN
 * VGO
 * VGQ
+
+Jive:
+* VGW
 
 Karu:
 * VGY
@@ -45,9 +52,15 @@ Mikesters:
 * VFF
 * VCD
 
-Tony:
-* VGCS
-
 Quench:
 * VGRD
 * VVH
+
+Sparx:
+* VGW
+
+Tony:
+* VGCS
+
+Wrightrj:
+* VGCA
